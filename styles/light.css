@@ -15,6 +15,7 @@
   --decorated-color: #353430;
   --button-hover-border: rgb(53 52 48 / 0.4);
   --rec-display: none;
+  color-scheme: light;
 }
 
 @media (prefers-color-scheme: light) {
@@ -29,5 +30,6 @@
     --decorated-color: #353430;
     --button-hover-border: rgb(53 52 48 / 0.4);
     --rec-display: none;
+    color-scheme: light;
   }
 }

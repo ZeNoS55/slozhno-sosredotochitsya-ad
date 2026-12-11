@@ -20,6 +20,7 @@
   --gallery-gap: 10px;
   --title-font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   --rec-display: flex;
+  color-scheme: dark;
 }
 
 @media (width >= 768px) {
